@@ -35,6 +35,11 @@ A single operational cycle proceeds as follows:
 Controllers will be designed **offline** in MATLAB/Simulink and then implemented in Python as objects inside the digital twin. There is no live co-simulation between Simulink and Isaac Sim.
 
 
+## Current Status
+Building mathematical models related to DC motor in MATLAB/SIMULINK. Additional documents will be added related to this.
+Adjusting PLC program and updating IOMAP regarding to these updates.
+
+
 ## Project Phases
 
 ### Phase 1: Core Autonomous Execution
