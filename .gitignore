@@ -7,3 +7,5 @@ venv/
 # Debug images written by the vision code on every run
 debug_vision_feed.jpg
 roi_snapshot_*.jpg
+
+.vscode/
